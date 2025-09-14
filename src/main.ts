@@ -7,7 +7,13 @@ async function bootstrap() {
   // Получаем разрешенные origins из переменных окружения
   const allowedOrigins = process.env.ALLOWED_ORIGINS 
     ? process.env.ALLOWED_ORIGINS.split(',')
-    : ['http://localhost:3000']; // fallback для разработки
+    : [
+        'https://www.elariosso-tech.com',
+        'https://elariosso-tech.com', 
+        'https://api.elariosso-tech.com',
+        'https://elariosso-server.onrender.com',
+        'http://localhost:3000'
+      ]; // fallback для разработки
 
   // Настройка CORS
   app.enableCors({
